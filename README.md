@@ -14,7 +14,7 @@
 
 > 💡 **Note:** Click the link below to watch the complete walkthrough explaining the Myntra data model, Power Query mixed-date cleaning, DAX revenue & return metrics, and two-page dashboard insights.
 
-* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/drive/folders/13aJkdDN4d52KEeoGK7JKL3vEvTTXH70U?usp=drive_link)**
+* 🔗 **Google Drive Video Link:** **[▶️ Click Here to Watch Project Explanation Video on Google Drive](https://drive.google.com/file/d/16l5k7GpkcpNBLBD2AYQ5qLBSpjcEgBpz/view?usp=sharing)**
 
 ---
 
